@@ -1,7 +1,81 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-09",
+  "bijgewerkt": "2026-12-10",
   "artikelen": [
+    {
+      "id": "mount-alberta-lawine-landry-2026",
+      "datum": "2026-12-09",
+      "categorie": "veiligheid",
+      "foto": "x:lawine3",
+      "bron": {
+        "naam": "Gripped",
+        "url": "https://gripped.com/news/canadian-alpinist-vincent-landry-dies-in-rockies"
+      },
+      "nl": {
+        "titel": "Canadese alpinist Vincent Landry omgekomen door lawine op Mount Alberta",
+        "intro": "De Canadese alpinist Vincent Landry is omgekomen bij een lawine op Mount Alberta in Jasper National Park, in de Canadese Rockies. De lawinedienst Avalanche Canada heeft de toedracht beschreven.",
+        "tekst": [
+          "Twee alpinisten klommen vanaf de gletsjer door gemengd terrein van rots en ijs naar de noordoostelijke col. Ze waren niet aangebonden. De voorste klimmer stak een sneeuwhelling over en maakte daarbij een lawine los, die hem over rotswanden naar de gletsjer eronder meevoerde. De tweede klimmer werd niet gegrepen, daalde af naar zijn partner en sloeg alarm met een satellietcommunicator. Het reddingsteam van Parks Canada haalde beide klimmers van de berg.",
+          "Landry kwam oorspronkelijk uit Quebec en had zware routes op zijn naam, waaronder de Slovak Direct op Denali, Deprivation op Mount Hunter en de Emperor Face van Mount Robson. De dag voor zijn vertrek naar Mount Alberta klom hij nog solo de ijsroute Polar Circus in Banff National Park.",
+          "Het verslag laat zien hoe weinig er nodig is: één sneeuwhelling in verder rotsachtig terrein was genoeg. Het laat ook zien wat een satellietcommunicator waard is op plekken zonder bereik. Zonder dat apparaat had de partner geen hulp kunnen oproepen."
+        ]
+      },
+      "en": {
+        "titel": "Canadian alpinist Vincent Landry killed by avalanche on Mount Alberta",
+        "intro": "Canadian alpinist Vincent Landry has died in an avalanche on Mount Alberta in Jasper National Park, in the Canadian Rockies. Avalanche Canada has described what happened.",
+        "tekst": [
+          "Two alpinists were climbing from the glacier through mixed rock and ice towards the north-east col. They were not roped up. The leader crossed a snow slope and released an avalanche, which swept him over cliffs to the glacier below. The second climber was not caught, climbed down to his partner and raised the alarm with a satellite communicator. The Parks Canada rescue team took both climbers off the mountain.",
+          "Landry was originally from Quebec and had serious routes to his name, including the Slovak Direct on Denali, Deprivation on Mount Hunter and the Emperor Face of Mount Robson. The day before he left for Mount Alberta he soloed the ice route Polar Circus in Banff National Park.",
+          "The report shows how little it takes: a single snow slope in otherwise rocky terrain was enough. It also shows what a satellite communicator is worth where there is no phone signal. Without that device the partner could not have called for help."
+        ]
+      },
+      "de": {
+        "titel": "Kanadischer Alpinist Vincent Landry stirbt in Lawine am Mount Alberta",
+        "intro": "Der kanadische Alpinist Vincent Landry ist bei einem Lawinenabgang am Mount Alberta im Jasper-Nationalpark in den kanadischen Rockies ums Leben gekommen. Der Lawinenwarndienst Avalanche Canada hat den Hergang beschrieben.",
+        "tekst": [
+          "Zwei Alpinisten stiegen vom Gletscher durch kombiniertes Gelände aus Fels und Eis zum Nordostsattel auf. Sie waren nicht angeseilt. Der Vorausgehende querte einen Schneehang und löste dabei eine Lawine aus, die ihn über Felswände auf den Gletscher darunter mitriss. Der zweite Kletterer wurde nicht erfasst, stieg zu seinem Partner ab und alarmierte mit einem Satelliten-Kommunikator die Rettung. Das Rettungsteam von Parks Canada holte beide vom Berg.",
+          "Landry stammte ursprünglich aus Quebec und hatte schwere Routen in seinem Tourenbuch, darunter die Slovak Direct am Denali, Deprivation am Mount Hunter und die Emperor Face am Mount Robson. Am Tag vor seiner Abreise zum Mount Alberta kletterte er noch solo die Eisroute Polar Circus im Banff-Nationalpark.",
+          "Der Bericht zeigt, wie wenig es braucht: Ein einzelner Schneehang in sonst felsigem Gelände genügte. Er zeigt auch, was ein Satelliten-Kommunikator dort wert ist, wo du kein Netz hast. Ohne das Gerät hätte der Partner keine Hilfe rufen können."
+        ]
+      }
+    },
+    {
+      "id": "grossglockner-hoger-beroep-februari-2027",
+      "datum": "2026-12-07",
+      "categorie": "veiligheid",
+      "foto": "x:heli4",
+      "bron": {
+        "naam": "Salzburg24",
+        "url": "https://www.salzburg24.at/news/salzburg/frau-stirbt-alleine-am-grossglockner-salzburger-im-februar-erneut-vor-gericht-art-347078"
+      },
+      "nl": {
+        "titel": "Großglockner-zaak: hoger beroep dient op 17 februari in Innsbruck",
+        "intro": "Het hof in Innsbruck behandelt op 17 februari het hoger beroep in de zaak van de 33-jarige vrouw die in januari 2025 op de Großglockner doodvroor. Zowel de verdediging als het openbaar ministerie ging in beroep tegen het eerste vonnis.",
+        "tekst": [
+          "De rechtbank veroordeelde haar partner, een nu 38-jarige man uit Salzburg, in februari voor dood door grove nalatigheid. Hij kreeg vijf maanden voorwaardelijk en een boete van 9.600 euro. Volgens de rechter, zelf een ervaren alpinist en bergredder, droeg de man de verantwoordelijkheid omdat zijn minder ervaren partner zich aan zijn zorg had toevertrouwd. De rechter vond dat hij de situatie verkeerd had ingeschat en dat de vrouw het met de juiste maatregelen waarschijnlijk had overleefd.",
+          "Het stel vertrok op 18 januari 2025 vanuit Kals in Oost-Tirol voor de Stüdlgraat op de 3.798 meter hoge Großglockner. De aanklacht noemt de tourplanning, te weinig nooduitrusting en een late noodoproep. De man zou pas rond half vier in de nacht alarm hebben geslagen, nadat hij de vrouw 50 meter onder de top had achtergelaten.",
+          "De man pleitte onschuldig. Hij zegt dat ze de tocht samen planden, dat hij niet als gids optrad en dat zijn uitgeputte partner hem vroeg hulp te gaan halen. De zaak is voor iedere touwgroep van belang, omdat de rechter ook op een privétocht een zorgplicht van de meest ervaren klimmer aannam."
+        ]
+      },
+      "en": {
+        "titel": "Grossglockner case: appeal to be heard in Innsbruck on 17 February",
+        "intro": "The higher regional court in Innsbruck will hear the appeal on 17 February in the case of the 33-year-old woman who froze to death on the Grossglockner in January 2025. Both the defence and the prosecution appealed the first verdict.",
+        "tekst": [
+          "In February the court convicted her partner, a man from Salzburg who is now 38, of grossly negligent homicide. He received a five-month suspended sentence and a fine of 9,600 euros. According to the judge, himself an experienced alpinist and mountain rescuer, the man carried the responsibility because his less experienced partner had put herself in his care. The judge found that he had misjudged the situation and that the woman would probably have survived with the right measures.",
+          "The couple set off on 18 January 2025 from Kals in East Tyrol for the Stüdlgrat on the 3,798-metre Grossglockner. The charge cites the tour planning, too little emergency equipment and a late emergency call. The man is said to have raised the alarm only at around half past three in the night, after leaving the woman 50 metres below the summit.",
+          "The man pleaded not guilty. He says they planned the tour together, that he was not acting as a guide and that his exhausted partner asked him to go and get help. The case matters to every rope team, because the judge assumed a duty of care for the most experienced climber even on a private trip."
+        ]
+      },
+      "de": {
+        "titel": "Großglockner-Fall: Berufung wird am 17. Februar in Innsbruck verhandelt",
+        "intro": "Das Oberlandesgericht Innsbruck verhandelt am 17. Februar die Berufung im Fall der 33-jährigen Frau, die im Jänner 2025 am Großglockner erfroren ist. Sowohl die Verteidigung als auch die Staatsanwaltschaft haben gegen das erste Urteil berufen.",
+        "tekst": [
+          "Das Gericht verurteilte ihren Partner, einen heute 38-jährigen Salzburger, im Februar wegen grob fahrlässiger Tötung. Er erhielt fünf Monate bedingt und eine Geldstrafe von 9.600 Euro. Nach Ansicht des Richters, selbst erfahrener Alpinist und Bergretter, trug der Mann die Verantwortung, weil sich seine weniger erfahrene Partnerin in seine Obhut begeben hatte. Der Richter befand, er habe die Lage falsch eingeschätzt und die Frau hätte mit den richtigen Maßnahmen wahrscheinlich überlebt.",
+          "Das Paar brach am 18. Jänner 2025 in Kals in Osttirol zum Stüdlgrat am 3.798 Meter hohen Großglockner auf. Die Anklage nennt die Tourenplanung, zu wenig Notfallausrüstung und einen späten Notruf. Der Mann soll erst gegen halb vier in der Nacht Alarm geschlagen haben, nachdem er die Frau 50 Meter unter dem Gipfel zurückgelassen hatte.",
+          "Der Mann bekannte sich nicht schuldig. Er sagt, sie hätten die Tour gemeinsam geplant, er sei nicht als Führer aufgetreten und seine erschöpfte Partnerin habe ihn gebeten, Hilfe zu holen. Für dich und deine Seilschaft ist der Fall wichtig, weil der Richter auch auf einer privaten Tour eine Sorgfaltspflicht des Erfahrensten annahm."
+        ]
+      }
+    },
     {
       "id": "placci-schenk-la-planta-de-shiva-2026",
       "datum": "2026-12-07",
