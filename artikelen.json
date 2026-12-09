@@ -3,6 +3,40 @@
   "bijgewerkt": "2026-12-09",
   "artikelen": [
     {
+      "id": "rogora-le-chant-des-muses-2026",
+      "datum": "2026-12-08",
+      "categorie": "klimmen",
+      "foto": "n:klimgraden",
+      "bron": {
+        "naam": "Gripped",
+        "url": "https://gripped.com/news/laura-rogora-climbs-5-15b-in-france/"
+      },
+      "nl": {
+        "titel": "Laura Rogora klimt Le Chant des Muses (9b) in Frankrijk",
+        "intro": "De Italiaanse sportklimster Laura Rogora (25) heeft Le Chant des Muses beklommen, een route van 9b in Romeyer in de Drôme. Het is haar derde 9b.",
+        "tekst": [
+          "Quentin Chastaigner boorde de route in. Seb Bouin deed in het voorjaar van 2026 de eerste beklimming. Hij beschrijft de lijn als een klim over de rug van een vooruitstekende rotsneus, waarbij uithoudingsvermogen telt. Op het eind wacht met vermoeide armen nog een lastige reik naar een slechte greep.",
+          "Rogora viel in haar derde poging op de laatste beweging en kwam terug om de route af te maken. Eerder dit jaar klom ze Bibliographie (9b+) in zes dagen. Le Chant des Muses is haar vierde route in 9b of zwaarder."
+        ]
+      },
+      "en": {
+        "titel": "Laura Rogora climbs Le Chant des Muses (9b) in France",
+        "intro": "Italian sport climber Laura Rogora, 25, has climbed Le Chant des Muses, a 9b route at Romeyer in the Drôme. It is her third 9b.",
+        "tekst": [
+          "Quentin Chastaigner bolted the route, and Seb Bouin made the first ascent in spring 2026. He describes the line as a climb along the crest of a prow with a big endurance element. At the end, with tired arms, a hard reach to a sloper still waits.",
+          "Rogora fell on the last move on her third attempt and came back to finish it. Earlier this year she climbed Bibliographie (9b+) in six days. Le Chant des Muses is her fourth route at 9b or harder."
+        ]
+      },
+      "de": {
+        "titel": "Laura Rogora klettert Le Chant des Muses (9b) in Frankreich",
+        "intro": "Die italienische Sportkletterin Laura Rogora (25) hat Le Chant des Muses geklettert, eine 9b in Romeyer in der Drôme. Es ist ihre dritte 9b.",
+        "tekst": [
+          "Quentin Chastaigner hat die Route eingebohrt, Seb Bouin gelang im Frühjahr 2026 die Erstbegehung. Er beschreibt die Linie als Kletterei über die Kante eines Vorsprungs mit viel Ausdauer. Am Ende wartet mit müden Armen noch ein schwerer Zug an einen Sloper.",
+          "Rogora stürzte bei ihrem dritten Versuch im letzten Zug und kam zurück, um die Route zu beenden. Anfang des Jahres kletterte sie Bibliographie (9b+) in sechs Tagen. Le Chant des Muses ist ihre vierte Route im Grad 9b oder schwerer."
+        ]
+      }
+    },
+    {
       "id": "patagonie-saint-exupery-rafael-juarez-2026",
       "datum": "2026-12-08",
       "categorie": "alpinisme",
