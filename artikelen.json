@@ -3,6 +3,43 @@
   "bijgewerkt": "2026-12-10",
   "artikelen": [
     {
+      "id": "steve-mcclure-climb-for-life-9a-2026",
+      "datum": "2026-12-06",
+      "categorie": "klimmen",
+      "foto": "n:klimgraden",
+      "bron": {
+        "naam": "Gripped",
+        "url": "https://gripped.com/news/56-year-old-steve-mcclure-climbs-5-14d/"
+      },
+      "nl": {
+        "titel": "Steve McClure klimt op zijn 56e Climb For Life (9a) op Sicilië",
+        "intro": "De Britse klimmer Steve McClure heeft op 56-jarige leeftijd Climb For Life (9a) geklommen in San Vito Lo Capo, op de noordwestpunt van Sicilië. Volgens Gripped is hij daarmee waarschijnlijk de oudste klimmer die een 9a heeft gedaan; bevestigd is dat niet.",
+        "tekst": [
+          "De route is 35 meter lang en zeer steil. McClure beschrijft een lange reeks kniegrepen om te herstellen, met een boulderpassage aan het eind. Adam Ondra deed in 2012 de eerste beklimming en de route is sindsdien weinig herhaald. Jennifer Wood klom hem in juni 2026, haar eerste 9a. Volgens McClure bracht zij hem op het idee.",
+          "McClure klimt al tientallen jaren op dit niveau. In 1998 opende hij Mutation, in 2003 Rainshadow (9a) en in 2017 Rainman, de eerste 9b van het Verenigd Koninkrijk, waar hij 127 klimdagen in tien seizoenen aan werkte. Een paar jaar geleden passeerde hij de grens van duizend routes van 8a of zwaarder.",
+          "Voor wie zelf naar San Vito Lo Capo wil: de zeelucht heeft de haken in het gebied aangetast en er loopt een grote actie om routes opnieuw te behaken. Een inzamelingsactie van klimmers en een gift van een lokale camping maken dat mogelijk."
+        ]
+      },
+      "en": {
+        "titel": "Steve McClure, 56, climbs Climb For Life (9a) in Sicily",
+        "intro": "British climber Steve McClure has climbed Climb For Life (9a) in San Vito Lo Capo, on the north-western tip of Sicily, at the age of 56. According to Gripped that probably makes him the oldest climber to have done a 9a; this has not been confirmed.",
+        "tekst": [
+          "The route is 35 metres long and very steep. McClure describes a long series of kneebar rests followed by a boulder problem at the top. Adam Ondra made the first ascent in 2012 and the route has seen few repeats since. Jennifer Wood climbed it in June 2026, her first 9a. McClure says she gave him the idea.",
+          "McClure has climbed at this level for decades. He established Mutation in 1998, Rainshadow (9a) in 2003 and, in 2017, Rainman, the first 9b in the United Kingdom, which took him 127 sessions over ten seasons. A few years ago he passed the mark of one thousand routes of 8a or harder.",
+          "If you plan to visit San Vito Lo Capo yourself: the sea air has corroded the bolts in the area and a major rebolting effort is under way. A fundraiser by climbers and a donation from a local campsite are paying for it."
+        ]
+      },
+      "de": {
+        "titel": "Steve McClure klettert mit 56 Jahren Climb For Life (9a) auf Sizilien",
+        "intro": "Der britische Kletterer Steve McClure hat mit 56 Jahren Climb For Life (9a) in San Vito Lo Capo an der Nordwestspitze Siziliens geklettert. Laut Gripped ist er damit wahrscheinlich der älteste Kletterer, dem eine 9a gelungen ist; bestätigt ist das nicht.",
+        "tekst": [
+          "Die Route ist 35 Meter lang und sehr steil. McClure beschreibt eine lange Folge von Knieklemmern zum Erholen und eine Boulderstelle am Ende. Adam Ondra gelang 2012 die Erstbegehung, seither wurde die Route selten wiederholt. Jennifer Wood kletterte sie im Juni 2026, ihre erste 9a. Laut McClure hat sie ihn auf die Idee gebracht.",
+          "McClure klettert seit Jahrzehnten auf diesem Niveau. 1998 eröffnete er Mutation, 2003 Rainshadow (9a) und 2017 Rainman, die erste 9b im Vereinigten Königreich, an der er 127 Klettertage in zehn Saisons arbeitete. Vor ein paar Jahren überschritt er die Marke von tausend Routen im Grad 8a oder schwerer.",
+          "Falls du selbst nach San Vito Lo Capo willst: Die Meeresluft hat die Haken im Gebiet angegriffen, und es läuft eine große Sanierungsaktion. Eine Spendenaktion von Kletterern und die Spende eines örtlichen Campingplatzes machen das möglich."
+        ]
+      }
+    },
+    {
       "id": "nepal-twintig-achtduizenders-uiaa-2026",
       "datum": "2026-12-01",
       "categorie": "expedities",
