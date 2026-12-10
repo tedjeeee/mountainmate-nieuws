@@ -3,6 +3,43 @@
   "bijgewerkt": "2026-12-10",
   "artikelen": [
     {
+      "id": "aidan-roberts-nth-degree-yosemite-2026",
+      "datum": "2026-12-09",
+      "categorie": "klimmen",
+      "foto": "n:klimgraden",
+      "bron": {
+        "naam": "PlanetMountain",
+        "url": "https://www.planetmountain.com/en/news/climbing/aidan-roberts-makes-first-ascent-nth-degree-9a-plus-boulder-problem-yosemite.html"
+      },
+      "nl": {
+        "titel": "Aidan Roberts klimt The Nth Degree in Yosemite en stelt 9A+ voor",
+        "intro": "De Britse boulderaar Aidan Roberts heeft de eerste beklimming gedaan van The Nth Degree, een boulder bij Camp 4 in Yosemite Valley. Hij stelt de graad 9A+ voor. Als die standhoudt, is dit de zwaarste boulder ter wereld.",
+        "tekst": [
+          "Het nieuws ging al een paar weken rond; Roberts heeft het nu zelf bevestigd. De boulder bestaat uit een intense reeks kleine lijsten. Een 9A+ is in het boulderen nog niet eerder bevestigd, dus de graad blijft een voorstel tot anderen de lijn herhalen.",
+          "Roberts is zelf voorzichtig. Hij zegt dat de grenzen van 9A nog niet vastliggen, maar dat het niveau dat hij voor deze lijn nodig had duidelijk hoger lag dan bij zijn eerdere boulders van die graad.",
+          "De beklimming volgt enkele weken na zijn eerste beklimming van Mistillery (9A), ook in Yosemite. Eerder klom hij al drie andere boulders van 9A: Arrival of the Birds, Spots of Time en Alphane."
+        ]
+      },
+      "en": {
+        "titel": "Aidan Roberts climbs The Nth Degree in Yosemite and proposes 9A+",
+        "intro": "British boulderer Aidan Roberts has made the first ascent of The Nth Degree, a boulder problem at Camp 4 in Yosemite Valley. He proposes a grade of 9A+. If it holds, this is the hardest boulder problem in the world.",
+        "tekst": [
+          "The news had been going round for a couple of weeks; Roberts has now confirmed it himself. The problem is an intense series of small crimps. No 9A+ has been confirmed in bouldering before, so the grade remains a proposal until others repeat the line.",
+          "Roberts himself is careful. He says the limits of 9A are not yet settled, but that the level he needed for this line was clearly higher than on his earlier problems of that grade.",
+          "The ascent comes a few weeks after his first ascent of Mistillery (9A), also in Yosemite. Before that he had climbed three other 9A problems: Arrival of the Birds, Spots of Time and Alphane."
+        ]
+      },
+      "de": {
+        "titel": "Aidan Roberts klettert The Nth Degree im Yosemite und schlägt 9A+ vor",
+        "intro": "Der britische Boulderer Aidan Roberts hat The Nth Degree erstbegangen, einen Boulder am Camp 4 im Yosemite Valley. Er schlägt den Grad 9A+ vor. Wenn er hält, ist das der schwerste Boulder der Welt.",
+        "tekst": [
+          "Die Nachricht machte schon seit ein paar Wochen die Runde; jetzt hat Roberts sie selbst bestätigt. Der Boulder besteht aus einer intensiven Folge kleiner Leisten. Eine 9A+ ist im Bouldern bisher nicht bestätigt, der Grad bleibt also ein Vorschlag, bis andere die Linie wiederholen.",
+          "Roberts selbst ist vorsichtig. Er sagt, die Grenzen von 9A stünden noch nicht fest, das Niveau für diese Linie habe aber klar über dem seiner früheren Boulder dieses Grades gelegen.",
+          "Die Begehung folgt wenige Wochen nach seiner Erstbegehung von Mistillery (9A), ebenfalls im Yosemite. Davor hatte er bereits drei weitere 9A-Boulder geklettert: Arrival of the Birds, Spots of Time und Alphane."
+        ]
+      }
+    },
+    {
       "id": "mount-alberta-lawine-landry-2026",
       "datum": "2026-12-09",
       "categorie": "veiligheid",
