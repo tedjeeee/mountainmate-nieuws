@@ -3,6 +3,43 @@
   "bijgewerkt": "2026-12-10",
   "artikelen": [
     {
+      "id": "nepal-twintig-achtduizenders-uiaa-2026",
+      "datum": "2026-12-01",
+      "categorie": "expedities",
+      "foto": "f:nieuws",
+      "bron": {
+        "naam": "Gripped",
+        "url": "https://gripped.com/news/there-are-actually-20-8000-metre-peaks-not-14/"
+      },
+      "nl": {
+        "titel": "Nepal wil twintig achtduizenders in plaats van veertien",
+        "intro": "Nepal vraagt opnieuw internationale erkenning voor zes extra toppen boven de 8.000 meter. Komt die er, dan telt de wereld twintig achtduizenders in plaats van veertien, waarvan veertien in Nepal. Voorlopig blijft de lijst van veertien gelden.",
+        "tekst": [
+          "De Nepalese bergsportbond NMA legde het voorstel voor op de algemene vergadering van de wereldbond UIAA, eind oktober in Kathmandu. Het gaat om Yalung Khang (8.505 m), Kangchenjunga Zuid (8.476 m), Kangchenjunga Centraal (8.473 m), Lhotse Middle (8.410 m), Lhotse Shar (8.400 m) en Yalung Khang West (8.077 m). Vier liggen in het Kangchenjunga-massief, twee in het Lhotse-massief. Nieuw ontdekt zijn ze niet: ze staan al lang bekend als hoge neventoppen.",
+          "De hoogte is niet het punt. De vraag is wanneer een top een zelfstandige berg is. Daarbij tellen onder meer de schartehoogte, de graat die toppen verbindt, de naam en de klimgeschiedenis mee. Volgens de NMA heeft elke top een eigen naam, een eigen ligging en eigen routes, en sta je met de ene top niet op de andere.",
+          "De UIAA noemde de vraag in 2024 terecht, maar adviseerde bij veertien te blijven, omdat er geen algemeen aanvaarde definitie is die een berg van een neventop scheidt. Nepal moet het voorstel nu via de bergsportcommissie van de UIAA indienen. De volgende algemene vergadering is in oktober 2027 in Chili. Wie alle achtduizenders wil beklimmen, heeft er dus nog steeds veertien te gaan."
+        ]
+      },
+      "en": {
+        "titel": "Nepal wants twenty eight-thousanders instead of fourteen",
+        "intro": "Nepal is again seeking international recognition for six more summits above 8,000 metres. If it succeeds, the world will count twenty eight-thousanders instead of fourteen, fourteen of them in Nepal. For now the list of fourteen stands.",
+        "tekst": [
+          "The Nepal Mountaineering Association (NMA) presented the proposal at the general assembly of the world federation UIAA in Kathmandu at the end of October. The summits are Yalung Khang (8,505 m), Kangchenjunga South (8,476 m), Kangchenjunga Central (8,473 m), Lhotse Middle (8,410 m), Lhotse Shar (8,400 m) and Yalung Khang West (8,077 m). Four are in the Kangchenjunga massif and two in the Lhotse massif. They are not new discoveries: they have long been known as high subsidiary summits.",
+          "Height is not the issue. The question is when a summit counts as a mountain in its own right. Prominence, the ridge linking summits, the name and the climbing history all play a part. The NMA argues that each summit has its own name, its own position and its own routes, and that standing on one does not mean standing on another.",
+          "In 2024 the UIAA called the question legitimate but advised keeping the list at fourteen, because there is no generally accepted definition that separates a mountain from a subsidiary summit. Nepal now has to submit the proposal through the UIAA Mountaineering Commission. The next general assembly is in October 2027 in Chile. Anyone setting out to climb all the eight-thousanders still has fourteen to go."
+        ]
+      },
+      "de": {
+        "titel": "Nepal will zwanzig Achttausender statt vierzehn",
+        "intro": "Nepal bemüht sich erneut um die internationale Anerkennung von sechs weiteren Gipfeln über 8.000 Meter. Gelingt das, zählt die Welt zwanzig Achttausender statt vierzehn, vierzehn davon in Nepal. Vorerst gilt weiter die Liste der vierzehn.",
+        "tekst": [
+          "Der nepalesische Bergsteigerverband NMA stellte den Vorschlag Ende Oktober auf der Generalversammlung des Weltverbands UIAA in Kathmandu vor. Es geht um Yalung Khang (8.505 m), Kangchendzönga Süd (8.476 m), Kangchendzönga Mitte (8.473 m), Lhotse Middle (8.410 m), Lhotse Shar (8.400 m) und Yalung Khang West (8.077 m). Vier liegen im Kangchendzönga-Massiv, zwei im Lhotse-Massiv. Neu entdeckt sind sie nicht: Sie sind seit Langem als hohe Nebengipfel bekannt.",
+          "Die Höhe ist nicht der Punkt. Die Frage ist, wann ein Gipfel ein eigenständiger Berg ist. Dabei zählen unter anderem die Schartenhöhe, der Grat zwischen den Gipfeln, der Name und die Besteigungsgeschichte. Der NMA argumentiert, jeder Gipfel habe einen eigenen Namen, eine eigene Lage und eigene Routen, und wer auf dem einen steht, stand noch nicht auf dem anderen.",
+          "Die UIAA nannte die Frage 2024 berechtigt, empfahl aber, bei vierzehn zu bleiben, weil es keine allgemein anerkannte Definition gibt, die einen Berg von einem Nebengipfel trennt. Nepal muss den Vorschlag nun über die Bergsteigerkommission der UIAA einreichen. Die nächste Generalversammlung ist im Oktober 2027 in Chile. Wenn du alle Achttausender besteigen willst, bleiben es also vorerst vierzehn."
+        ]
+      }
+    },
+    {
       "id": "aidan-roberts-nth-degree-yosemite-2026",
       "datum": "2026-12-09",
       "categorie": "klimmen",
