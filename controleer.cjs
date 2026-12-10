@@ -17,6 +17,9 @@ json.artikelen.forEach((a, i) => {
   if (ids.has(a.id)) fout('id komt twee keer voor'); ids.add(a.id);
   if (a.datum !== null && !/^\d{4}-\d{2}-\d{2}$/.test(a.datum || '')) fout('datum moet JJJJ-MM-DD zijn (de datum van de bron)');
   if (a.datum && a.datum > new Date(Date.now() + 86400000).toISOString().slice(0, 10)) fout('datum ligt in de toekomst');
+  // geplaatst: het moment waarop het artikel in dit bestand kwam (UTC). De app sorteert hierop.
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(a.geplaatst || '')) fout('geplaatst ontbreekt of is geen tijdstip als 2026-12-10T12:07:00Z');
+  else if (Date.parse(a.geplaatst) > Date.now() + 600000) fout('geplaatst ligt in de toekomst');
   if (!CATEGORIEEN.includes(a.categorie)) fout('categorie moet een van: ' + CATEGORIEEN.join(', '));
   if (!a.foto || !(a.foto in fotos) && !/^[a-z]{1,2}:/.test(a.foto)) fout('foto moet een sleutel uit fotosleutels.json zijn');
   if (!a.bron || !a.bron.naam || !/^https:\/\/[^\s"'<>]+$/.test(a.bron.url || '')) fout('bron moet een naam en een https-adres hebben');

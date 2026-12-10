@@ -19,6 +19,7 @@ Dit bestand is de opdracht voor wie (of wat) de artikelen schrijft. De app toont
 {
   "id": "korte-naam-met-streepjes-2026",
   "datum": "2026-12-05",
+  "geplaatst": "2026-12-05T09:30:00Z",
   "categorie": "expedities",
   "foto": "x:ebc3",
   "bron": { "naam": "Naam van de bron", "url": "https://..." },
@@ -28,6 +29,7 @@ Dit bestand is de opdracht voor wie (of wat) de artikelen schrijft. De app toont
 }
 ```
 - `datum`: de datum waarop de bron het nieuws bracht.
+- `geplaatst`: het moment waarop je het artikel in dit bestand zet, in UTC, als `2026-12-10T12:07:00Z`. De app sorteert hierop en toont dit als de datum van het artikel; `datum` staat erbij als "nieuws van …". Zo staat een vandaag geschreven artikel bovenaan, ook als het nieuws zelf een paar dagen oud is.
 - `categorie`: alpinisme, expedities, klimmen, skitour, trail, gear of veiligheid.
 - `foto`: precies één sleutel uit `fotosleutels.json` waarvan de beschrijving bij het onderwerp past. Past er geen enkele echt, kies dan de foto van het juiste gebergte of de juiste activiteit; nooit een foto die iets anders laat zien dan waar het artikel over gaat.
 - `bron.url`: het adres van het artikel zelf, niet van de voorpagina. Elke bron-url komt maar één keer voor.
