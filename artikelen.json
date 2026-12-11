@@ -1,7 +1,48 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-10",
+  "bijgewerkt": "2026-12-11",
   "artikelen": [
+    {
+      "id": "dag-van-de-bergen-2026-herders-en-winterrust",
+      "datum": "2026-12-11",
+      "geplaatst": "2026-12-11T00:30:00Z",
+      "categorie": "skitour",
+      "foto": "u:skitour",
+      "bron": {
+        "naam": "FAO / Mountain Partnership",
+        "url": "https://www.fao.org/international-mountain-day"
+      },
+      "nl": {
+        "titel": "Dag van de Bergen: aandacht voor bergherders en voor winterrust",
+        "intro": "Vandaag, 11 december, is het de Internationale Dag van de Bergen. De Verenigde Naties zetten dit jaar de herders in de bergen centraal. De Duitse Alpenvereniging gebruikt de dag om tourskiërs en sneeuwschoenwandelaars te vragen de rustgebieden voor wild te mijden.",
+        "tekst": [
+          "Het thema van 2026 is bergherders: mensen die met hun vee rondtrekken, zo bijdragen aan de voedselvoorziening en kwetsbare bergweiden onderhouden. De dag sluit aan bij het Internationale Jaar van Weidegronden en Herders. De coördinatie ligt bij het secretariaat van het Mountain Partnership, onderdeel van de voedsel- en landbouworganisatie FAO.",
+          "De Duitse Alpenvereniging (DAV) wijst op twee dingen die bij wintertochten vaak worden onderschat, waaronder de bescherming van gevoelige leefgebieden van dieren. De DAV vraagt iedereen de aangewezen rustgebieden van 15 december tot en met 30 april niet te betreden of te bevaren, ook als er weinig sneeuw ligt.",
+          "Wat betekent dat voor je eigen tocht? Kijk bij het plannen van een skitour of sneeuwschoentocht in de Beierse Alpen of er een rustgebied op je route ligt en kies dan een andere lijn. Dieren die in de winter worden opgejaagd verbruiken energie die ze niet kunnen aanvullen.",
+          "Mountain Wilderness International houdt op 14 december een online gesprek onder de titel Changing Mountains. Vijf mensen met tientallen jaren ervaring in bekende berggebieden vertellen daar hoe zij de bergen hebben zien veranderen."
+        ]
+      },
+      "en": {
+        "titel": "Mountain Day: a focus on mountain herders and on winter quiet zones",
+        "intro": "Today, 11 December, is International Mountain Day. The United Nations is putting mountain pastoralists at the centre this year. The German Alpine Club is using the day to ask ski tourers and snowshoers to stay out of wildlife quiet zones.",
+        "tekst": [
+          "The 2026 theme is mountain pastoralists: people who move with their animals, contribute to food security and look after fragile mountain rangelands. The day ties in with the International Year of Rangelands and Pastoralists. It is coordinated by the Mountain Partnership Secretariat, part of the Food and Agriculture Organization (FAO).",
+          "The German Alpine Club (DAV) points to two things that are often underestimated on winter outings, including the protection of sensitive animal habitats. The DAV asks everyone not to enter or ski through the designated quiet zones from 15 December to 30 April, even when there is little snow.",
+          "What does that mean for your own trip? When planning a ski tour or snowshoe walk in the Bavarian Alps, check whether a quiet zone lies on your route and pick another line if it does. Animals that are startled in winter burn energy they cannot replace.",
+          "Mountain Wilderness International is hosting an online conversation called Changing Mountains on 14 December. Five people with decades of experience in well-known mountain regions will describe how they have seen the mountains change."
+        ]
+      },
+      "de": {
+        "titel": "Tag der Berge: Berghirten im Mittelpunkt, dazu der Appell zur Winterruhe",
+        "intro": "Heute, am 11. Dezember, ist der Internationale Tag der Berge. Die Vereinten Nationen stellen in diesem Jahr die Hirtinnen und Hirten der Berge in den Mittelpunkt. Der Deutsche Alpenverein nutzt den Tag, um Skitourengeher und Schneeschuhwanderer zu bitten, die Schongebiete für Wildtiere zu meiden.",
+        "tekst": [
+          "Das Thema 2026 sind die Berghirten: Menschen, die mit ihren Tieren umherziehen, zur Ernährungssicherheit beitragen und empfindliche Bergweiden pflegen. Der Tag gehört zum Internationalen Jahr der Weidelandschaften und Hirten. Koordiniert wird er vom Sekretariat der Mountain Partnership bei der Welternährungsorganisation FAO.",
+          "Der Deutsche Alpenverein (DAV) weist auf zwei Dinge hin, die bei Wintertouren oft unterschätzt werden, darunter der Schutz empfindlicher Lebensräume von Tieren. Der DAV bittet alle, die ausgewiesenen Schongebiete vom 15. Dezember bis zum 30. April nicht zu betreten oder zu befahren, auch bei wenig Schnee.",
+          "Was heißt das für die eigene Tour? Wer eine Skitour oder Schneeschuhtour in den Bayerischen Alpen plant, prüft, ob ein Schongebiet auf der Route liegt, und wählt dann eine andere Linie. Tiere, die im Winter aufgescheucht werden, verbrauchen Energie, die sie nicht ersetzen können.",
+          "Mountain Wilderness International lädt für den 14. Dezember zu einem Online-Gespräch mit dem Titel Changing Mountains ein. Fünf Menschen mit jahrzehntelanger Erfahrung in bekannten Bergregionen berichten, wie sie die Veränderung der Berge erlebt haben."
+        ]
+      }
+    },
     {
       "id": "steve-mcclure-climb-for-life-9a-2026",
       "datum": "2026-12-06",
