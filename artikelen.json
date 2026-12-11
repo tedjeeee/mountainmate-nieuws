@@ -3,6 +3,50 @@
   "bijgewerkt": "2026-12-11",
   "artikelen": [
     {
+      "id": "lawinebulletins-gestart-winter-2026-27",
+      "datum": "2026-11-24",
+      "geplaatst": "2026-12-11T07:10:00Z",
+      "categorie": "veiligheid",
+      "foto": "x:lawine2",
+      "bron": {
+        "naam": "Deutscher Alpenverein (DAV)",
+        "url": "https://www.alpenverein.de/verband/presse/pressemeldungen/winterstart-in-den-bergen-dav-raet-zu-guter-vorbereitung"
+      },
+      "nl": {
+        "titel": "Lawinebulletins zijn weer gestart: zo begin je de winter goed",
+        "intro": "De winter is begonnen in de Alpen en de lawinewaarschuwingsdiensten publiceren weer. Het Zwitserse bulletin verschijnt sinds 19 november en geeft dit seizoen ook een vooruitblik op overmorgen. De Duitse Alpenvereniging (DAV) zet op een rij waar je bij je eerste wintertochten op moet letten.",
+        "tekst": [
+          "Het Zwitserse lawinebulletin van het SLF dekt nu 149 waarschuwingsregio's. Voor Tirol, Zuid-Tirol en Trentino verschijnt het gezamenlijke Euregio-rapport vanaf december dagelijks; tot die tijd meldt de Tiroolse dienst bijzonderheden op zijn blog. Beieren begint eind november of begin december, afhankelijk van de sneeuw. Alle diensten publiceren uiterlijk om 17.00 uur voor de volgende dag.",
+          "Plan je tocht thuis, raadt de DAV aan, en kijk of de route, de omstandigheden van dat moment en je eigen niveau bij elkaar passen. Een webcam laat maar een klein stukje zien. De dagen zijn kort: spreek vooraf een omkeertijd af en houd tijd over.",
+          "Controleer voor het seizoen je lawinepieper: batterijen en software. Leg schep en sonde klaar en oefen het zoeken en uitgraven voordat je het nodig hebt. In onbeveiligd terrein hoort de volledige set mee, en voor elke tocht doe je met de groep een piepercheck.",
+          "Bij weinig sneeuw liggen stenen en wortels vlak onder het oppervlak, wat de kans op blessures vergroot. Op bevroren paden helpen lichte stijgijzers. Neem verder een hoofdlamp, warme reservekleding, een noodset met reddingsdeken, een bivakzak en iets warms te drinken mee.",
+          "Veel hutten zijn in de winter onbemand. Sommige hebben een winterruimte, soms alleen met sleutel, en brandhout is er niet overal. Vraag het na bij de hut zelf voordat je vertrekt."
+        ]
+      },
+      "en": {
+        "titel": "Avalanche bulletins are back: how to start the winter well",
+        "intro": "Winter has arrived in the Alps and the avalanche warning services are publishing again. The Swiss bulletin has been out since 19 November and this season also looks ahead to the day after tomorrow. The German Alpine Club (DAV) has listed what to watch for on your first winter outings.",
+        "tekst": [
+          "The Swiss SLF avalanche bulletin now covers 149 warning regions. For Tyrol, South Tyrol and Trentino the joint Euregio report appears daily from December; until then the Tyrolean service posts updates on its blog when needed. Bavaria starts in late November or early December, depending on the snow. All services publish by 5 pm for the following day.",
+          "Plan your trip at home, the DAV advises, and check that the route, the conditions on the day and your own ability match. A webcam only shows a small part of the picture. Days are short: agree a turnaround time beforehand and keep time in reserve.",
+          "Check your avalanche transceiver before the season: batteries and software. Have your shovel and probe ready and practise searching and digging before you need it. In unsecured terrain the full kit goes with you, and the group does a transceiver check before every tour.",
+          "With thin snow cover, rocks and roots sit just below the surface, which raises the risk of injury. Light crampons help on icy paths. Also pack a headlamp, warm spare clothing, a first-aid kit with an emergency blanket, a bivvy bag and a warm drink.",
+          "Many huts are unstaffed in winter. Some have a winter room, sometimes only with a key, and firewood is not available everywhere. Check with the hut itself before you set off."
+        ]
+      },
+      "de": {
+        "titel": "Die Lawinenberichte laufen wieder: so gelingt der Start in den Winter",
+        "intro": "In den Alpen hat der Winter begonnen, und die Lawinenwarndienste berichten wieder. Das Schweizer Bulletin erscheint seit dem 19. November und blickt in dieser Saison auch auf den übernächsten Tag. Der Deutsche Alpenverein (DAV) hat zusammengestellt, worauf es bei den ersten Wintertouren ankommt.",
+        "tekst": [
+          "Das Lawinenbulletin des SLF deckt jetzt 149 Warnregionen ab. Für Tirol, Südtirol und das Trentino erscheint der gemeinsame Euregio-Report ab Dezember täglich; bis dahin meldet der Tiroler Dienst Besonderheiten bei Bedarf in seinem Blog. Bayern startet je nach Schneelage Ende November oder Anfang Dezember. Alle Dienste veröffentlichen bis 17 Uhr für den Folgetag.",
+          "Die Tour zu Hause planen, rät der DAV, und prüfen, ob Route, aktuelle Verhältnisse und das eigene Können zusammenpassen. Eine Webcam zeigt nur einen kleinen Ausschnitt. Die Tage sind kurz: vorher eine Umkehrzeit festlegen und Zeitreserven einplanen.",
+          "Vor der Saison das LVS-Gerät prüfen: Batterien und Software. Schaufel und Sonde bereitlegen und das Suchen und Ausgraben üben, bevor es ernst wird. Im ungesicherten Gelände gehört die komplette Ausrüstung dazu, und vor jeder Tour macht die Gruppe einen LVS-Check.",
+          "Bei wenig Schnee liegen Steine und Wurzeln knapp unter der Oberfläche, das erhöht die Verletzungsgefahr. Auf vereisten Wegen helfen Grödel. Außerdem in den Rucksack: Stirnlampe, warme Wechselkleidung, Erste-Hilfe-Set mit Rettungsdecke, Biwaksack und ein warmes Getränk.",
+          "Viele Hütten sind im Winter nicht bewirtschaftet. Manche haben einen Winterraum, teils nur mit Schlüssel, und Brennholz gibt es nicht überall. Vor dem Aufbruch direkt bei der Hütte nachfragen."
+        ]
+      }
+    },
+    {
       "id": "dag-van-de-bergen-2026-herders-en-winterrust",
       "datum": "2026-12-11",
       "geplaatst": "2026-12-11T00:30:00Z",
